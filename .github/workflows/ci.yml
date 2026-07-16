@@ -1,0 +1,50 @@
+name: CI — Enterprise API
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  unit-tests:
+    uses: ericksonlopezf/dotnet-shared-kernel/.github/workflows/dotnet-build-test.yml@main
+    with:
+      test-project: tests/EnterpriseApi.Tests.Unit/EnterpriseApi.Tests.Unit.csproj
+      artifact-name: unit-test-results
+
+  integration-tests:
+    name: Integration Tests (Docker)
+    runs-on: ubuntu-latest
+
+    env:
+      DOTNET_NOLOGO: true
+      DOTNET_SKIP_FIRST_TIME_EXPERIENCE: true
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Restore & Build
+        run: |
+          dotnet restore
+          dotnet build --no-restore --configuration Release
+
+      - name: Integration Tests
+        run: >
+          dotnet test tests/EnterpriseApi.Tests.Integration/EnterpriseApi.Tests.Integration.csproj
+          --no-build
+          --configuration Release
+          --logger "trx;LogFileName=integration-results.trx"
+          --results-directory ./test-results
+
+      - name: Upload Results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: integration-test-results
+          path: ./test-results/

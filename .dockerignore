@@ -1,0 +1,17 @@
+**/.dockerignore
+**/bin
+**/obj
+**/node_modules
+**/.git
+**/.vs
+**/.vscode
+**/.idea
+**/test-results
+**/TestResults
+**/coverage
+**/*.trx
+**/*.user
+**/docs
+**/tests
+**/*.md
+LICENSE
