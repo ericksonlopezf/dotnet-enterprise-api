@@ -1,23 +1,23 @@
+// Copyright © Erickson Lopez. MIT License.
+using System;
 using EnterpriseApi.Api.Endpoints.Products;
 using EnterpriseApi.Api.Extensions;
 using EnterpriseApi.Api.Middleware;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.AspNetCore.Http;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
 using Serilog;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// ─── Logging ──────────────────────────────────────────────────────────────────
 builder.AddSerilog();
-
-// ─── Application Layer ────────────────────────────────────────────────────────
 builder.Services.AddApplication();
-
-// ─── Infrastructure Layer ─────────────────────────────────────────────────────
 builder.Services.AddInfrastructure(builder.Configuration);
-
-// ─── Authentication & Authorization ──────────────────────────────────────────
 builder.Services.AddAuth(builder.Configuration);
-
-// ─── API Features ─────────────────────────────────────────────────────────────
+builder.Services.AddOpenTelemetryObservability();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddOpenApi();
 builder.Services.AddProblemDetails();
@@ -33,7 +33,6 @@ builder.Services.AddCors(options =>
 builder.Services.AddOutputCache(options =>
     options.AddBasePolicy(policy => policy.Expire(TimeSpan.FromSeconds(30))));
 
-// ─── App Pipeline ─────────────────────────────────────────────────────────────
 var app = builder.Build();
 
 app.UseSerilogRequestLogging();
@@ -51,11 +50,14 @@ app.UseAuthorization();
 
 app.UseMiddleware<RequestContextMiddleware>();
 
-// ─── Endpoints ────────────────────────────────────────────────────────────────
 app.MapProductEndpoints();
 app.MapHealthChecks("/health");
 
 await app.RunAsync();
 
 // Required for integration test WebApplicationFactory
+/// <summary>
+/// Provides the entry point and hosting configuration for the Enterprise API application.
+/// </summary>
 public partial class Program;
+

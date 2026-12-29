@@ -1,0 +1,65 @@
+<!-- Copyright © Erickson Lopez. MIT License. -->
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- EricksonLopez Ecosystem Candidate Packages -->
+    <PackageVersion Include="EricksonLopez.Events.OpenTelemetry" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Mediator" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Mediator.FluentValidation" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Mediator.Generator" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Mediator.OpenTelemetry" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Mediator.Result" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Pagination" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Pagination.Abstractions" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Pagination.AspNetCore" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Result" Version="4.0.0" />
+    <PackageVersion Include="EricksonLopez.Result.FluentValidation" Version="4.0.0" />
+    <PackageVersion Include="EricksonLopez.Result.OpenTelemetry" Version="4.0.0" />
+    <PackageVersion Include="EricksonLopez.SharedKernel" Version="5.0.0" />
+    <PackageVersion Include="EricksonLopez.SqlBuilder.OpenTelemetry" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Transaction" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Transaction.Abstractions" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Transaction.PostgreSql" Version="3.0.0" />
+    <PackageVersion Include="EricksonLopez.Validation" Version="3.0.0" />
+
+    <!-- Core & Third-Party Dependencies -->
+    <PackageVersion Include="AspNetCore.HealthChecks.NpgSql" Version="9.0.0" />
+    <PackageVersion Include="Dapper" Version="2.1.89" />
+    <PackageVersion Include="FluentValidation" Version="12.2.0" />
+    <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.12" />
+    <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.12" />
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.IdentityModel.Tokens" Version="8.19.2" />
+    <PackageVersion Include="Npgsql" Version="11.0.0" />
+    <PackageVersion Include="OpenTelemetry" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Api" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Exporter.Console" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.22.0" />
+    <PackageVersion Include="Serilog.AspNetCore" Version="10.0.0" />
+    <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.1" />
+    <PackageVersion Include="System.IdentityModel.Tokens.Jwt" Version="8.19.2" />
+    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
+
+    <!-- Testing -->
+    <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
+    <PackageVersion Include="coverlet.collector" Version="10.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.12" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.10.1" />
+    <PackageVersion Include="NSubstitute" Version="6.2.0" />
+    <PackageVersion Include="Testcontainers.PostgreSql" Version="4.15.0" />
+    <PackageVersion Include="xunit" Version="2.9.3" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+</Project>

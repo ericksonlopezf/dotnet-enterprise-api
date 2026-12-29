@@ -1,12 +1,17 @@
 <Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/EricksonLopez.EnterpriseApi.Showcase/EricksonLopez.EnterpriseApi.Showcase.csproj" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/EnterpriseApi.Api/EnterpriseApi.Api.csproj" />
     <Project Path="src/EnterpriseApi.Application/EnterpriseApi.Application.csproj" />
     <Project Path="src/EnterpriseApi.Domain/EnterpriseApi.Domain.csproj" />
     <Project Path="src/EnterpriseApi.Infrastructure/EnterpriseApi.Infrastructure.csproj" />
+    <Project Path="src/EricksonLopez.Hosting.Aspire/EricksonLopez.Hosting.Aspire.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/EnterpriseApi.Tests.Integration/EnterpriseApi.Tests.Integration.csproj" />
     <Project Path="tests/EnterpriseApi.Tests.Unit/EnterpriseApi.Tests.Unit.csproj" />
+    <Project Path="tests/EricksonLopez.Hosting.Aspire.Tests/EricksonLopez.Hosting.Aspire.Tests.csproj" />
   </Folder>
 </Solution>

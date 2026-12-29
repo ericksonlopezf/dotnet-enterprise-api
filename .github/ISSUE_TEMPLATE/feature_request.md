@@ -1,6 +1,6 @@
 ---
 name: Feature Request
-about: Suggest a new feature or improvement
+about: Suggest an enhancement or architectural improvement for EricksonLopez.EnterpriseApi
 title: "[FEATURE] "
 labels: enhancement
 assignees: ''
@@ -8,16 +8,16 @@ assignees: ''
 
 ## Problem Statement
 
-A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+A clear and concise description of the problem or architectural gap.
 
 ## Proposed Solution
 
-A clear and concise description of what you want to happen.
+A clear and concise description of the proposed change and affected layer (`Domain`, `Application`, `Infrastructure`, `Api`, or `EricksonLopez.Hosting.Aspire`).
 
 ## Alternatives Considered
 
-A clear and concise description of any alternative solutions or features you've considered.
+Any alternative designs or existing `EricksonLopez.*` ecosystem packages considered.
 
 ## Additional Context
 
-Add any other context, mockups, or references about the feature request here.
+Add any context, contract specifications, or references relevant to the proposal.

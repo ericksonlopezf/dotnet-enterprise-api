@@ -1,0 +1,51 @@
+<!-- Copyright © Erickson Lopez. MIT License. -->
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>EricksonLopez.EnterpriseApi.Showcase</RootNamespace>
+    <AssemblyName>EricksonLopez.EnterpriseApi.Showcase</AssemblyName>
+    <Description>Official Reference Implementation and Executable Showcase for EricksonLopez.EnterpriseApi.</Description>
+    <IsPackable>false</IsPackable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <IsAotCompatible>false</IsAotCompatible>
+    <EnableTrimAnalyzer>false</EnableTrimAnalyzer>
+    <NoWarn>$(NoWarn);CA1707;IDE1006;CA1848;CA2007;CA1861;CA1859;CA1852;CA1031;CA1303;CA1812</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Source Project References within dotnet-enterprise-api -->
+    <ProjectReference Include="..\..\src\EnterpriseApi.Domain\EnterpriseApi.Domain.csproj" />
+    <ProjectReference Include="..\..\src\EnterpriseApi.Application\EnterpriseApi.Application.csproj" />
+    <ProjectReference Include="..\..\src\EnterpriseApi.Infrastructure\EnterpriseApi.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\EnterpriseApi.Api\EnterpriseApi.Api.csproj" />
+    <ProjectReference Include="..\..\src\EricksonLopez.Hosting.Aspire\EricksonLopez.Hosting.Aspire.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Candidate Ecosystem Package References -->
+    <PackageReference Include="EricksonLopez.Mediator" />
+    <PackageReference Include="EricksonLopez.Mediator.FluentValidation" />
+    <PackageReference Include="EricksonLopez.Pagination" />
+    <PackageReference Include="EricksonLopez.Pagination.Abstractions" />
+    <PackageReference Include="EricksonLopez.Result" />
+    <PackageReference Include="EricksonLopez.Result.OpenTelemetry" />
+    <PackageReference Include="EricksonLopez.SharedKernel" />
+    <PackageReference Include="EricksonLopez.Transaction" />
+    <PackageReference Include="EricksonLopez.Validation" />
+
+    <!-- Central Package Management handles versions via Directory.Packages.props -->
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+    <PackageReference Include="OpenTelemetry.Exporter.Console" />
+    <PackageReference Include="Serilog.AspNetCore" />
+    <PackageReference Include="Serilog.Sinks.Console" />
+    <PackageReference Include="Dapper" />
+    <PackageReference Include="Npgsql" />
+  </ItemGroup>
+
+</Project>

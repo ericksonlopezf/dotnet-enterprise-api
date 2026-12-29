@@ -1,0 +1,25 @@
+# Copyright © Erickson Lopez. MIT License.
+# Default owner for all repository files
+* @ericksonlopezf
+
+# Application source & hosting defaults
+/src/ @ericksonlopezf
+/samples/ @ericksonlopezf
+/tests/ @ericksonlopezf
+
+# Build, compliance, and CI/CD configuration
+/Directory.Build.props @ericksonlopezf
+/Directory.Packages.props @ericksonlopezf
+/EnterpriseApi.slnx @ericksonlopezf
+/global.json @ericksonlopezf
+/.github/ @ericksonlopezf
+/scripts/ @ericksonlopezf
+
+# Documentation & governance
+/docs/ @ericksonlopezf
+/README.md @ericksonlopezf
+/CHANGELOG.md @ericksonlopezf
+/CONTRIBUTING.md @ericksonlopezf
+/CODE_OF_CONDUCT.md @ericksonlopezf
+/SECURITY.md @ericksonlopezf
+/SUPPORT.md @ericksonlopezf

@@ -1,18 +1,30 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<!-- Copyright © Erickson Lopez. MIT License. -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\EnterpriseApi.Domain\EnterpriseApi.Domain.csproj" />
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="FluentValidation" Version="12.1.1" />
-    <PackageReference Include="MediatR" Version="14.2.0" />
+    <PackageReference Include="EricksonLopez.Mediator" />
+    <PackageReference Include="EricksonLopez.Mediator.FluentValidation" />
+    <PackageReference Include="EricksonLopez.Mediator.Generator" PrivateAssets="all" />
+    <PackageReference Include="EricksonLopez.Mediator.Result" />
+    <PackageReference Include="EricksonLopez.Pagination" />
+    <PackageReference Include="EricksonLopez.Pagination.Abstractions" />
+    <PackageReference Include="EricksonLopez.Result" />
+    <PackageReference Include="EricksonLopez.Result.FluentValidation" />
+    <PackageReference Include="EricksonLopez.Transaction.Abstractions" />
+    <PackageReference Include="EricksonLopez.Validation" />
+    <PackageReference Include="FluentValidation" />
   </ItemGroup>
-
-  <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
-  </PropertyGroup>
 
 </Project>

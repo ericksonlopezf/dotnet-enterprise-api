@@ -1,5 +1,8 @@
+// Copyright © Erickson Lopez. MIT License.
 using AwesomeAssertions;
 using EnterpriseApi.Domain.Products;
+using EricksonLopez.Result;
+using Xunit;
 
 namespace EnterpriseApi.Tests.Unit.Domain;
 
@@ -22,8 +25,9 @@ public sealed class ProductTests
     {
         var result = Product.Create("Widget", "Description", 10m, 5);
 
-        result.Value.DomainEvents.Should().HaveCount(1);
-        result.Value.DomainEvents[0].Should().BeOfType<ProductCreatedEvent>();
+        var events = result.Value.DrainDomainEvents();
+        events.Should().HaveCount(1);
+        events[0].Should().BeOfType<ProductCreatedEvent>();
     }
 
     [Theory]
@@ -96,3 +100,4 @@ public sealed class ProductTests
         product.IsActive.Should().BeFalse();
     }
 }
+
