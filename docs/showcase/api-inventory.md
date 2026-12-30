@@ -12,7 +12,7 @@
 | Project | Classification | Assembly Name | Public Types | Public Methods (Scanner Scope) |
 |---|---|---|---:|---:|
 | `src/EnterpriseApi.Domain` | `CoreLibrary` | `EnterpriseApi.Domain` | 2 | 7 |
-| `src/EnterpriseApi.Application` | `CoreLibrary` | `EnterpriseApi.Application` | 22 | 14 |
+| `src/EnterpriseApi.Application` | `CoreLibrary` | `EnterpriseApi.Application` | 23 | 14 |
 | `src/EnterpriseApi.Infrastructure` | `Infrastructure` | `EnterpriseApi.Infrastructure` | 2 | 9 |
 | `src/EnterpriseApi.Api` | `Infrastructure` | `EnterpriseApi.Api` | 7 | 7 |
 | `src/EricksonLopez.Hosting.Aspire` | `Infrastructure` | `EricksonLopez.Hosting.Aspire` | 1 | 4 |
